@@ -77,7 +77,19 @@ It will compress the PLY sequences into DGS format, which consists of a `.dgs` m
 
 ### Install and Setup
 
+**IMPORTANT: Initialize Git Submodules First!**
+
+This repository uses the Gsplat package as a submodule. After cloning, you must initialize the submodule:
+
+```bash
+git submodule update --init --recursive
+```
+
+If you cloned without `--recursive`, running the above command will download the required Gsplat dependency.
+
 The unity package DynGsplat depends on [wuyize25/gsplat-unity](https://github.com/wuyize25/gsplat-unity), please install and setup the Gsplat package following [Gsplat/README.md](https://github.com/wuyize25/gsplat-unity/blob/main/README.md). Then install the DynGsplat package (DynGsplat/package.json). DynGsplat also depends on Unity's Addressables package. If you haven't installed it before, Addressables will be installed automatically when you install DynGsplat. However, you need to complete the initial configuration for Addressables before using DynGsplat: click `Window > Asset Management > Addressables > Groups`, and then click "Create Addressables Settings" in the window that appears.
+
+**Troubleshooting**: If you encounter rendering issues, see [TROUBLESHOOTING_CN.md](./TROUBLESHOOTING_CN.md) (中文故障排查指南).
 
 ### Import Assets
 
